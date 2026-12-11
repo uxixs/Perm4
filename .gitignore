@@ -1,0 +1,7 @@
+.lake/
+build/
+_check_axioms.lean
+*.olean
+*.ilean
+*.trace
+.DS_Store
