@@ -1,6 +1,6 @@
 # Formal Verification of the Exact Homogeneous ABP Width of $\mathrm{Perm}_4$
 
-Lean 4 (`v4.36.0`, Mathlib) formalization accompanying the paper *"Exact Width-Five Algebraic Branching Programs for the $4 \times 4$ Permanent"* and its follow-up on the exact width.
+Lean 4 (`v4.36.0`, Mathlib) formalization accompanying the paper *"The exact homogeneous algebraic branching program width of the $4 \times 4$ permanent is six"* (Kyuhwan Jeong, [aiXiv:2612.03875](https://aixiv.online/abs/2612.03875)). The module `PaperIThm69` formalizes Theorem 6.9 of the author's earlier paper *"A border lower bound of $n+1$ for the homogeneous ABP width of the permanent"* (aiXiv:2612.03219).
 
 ## Main Result
 `exactWidthSixTarget : ExactWidthSixTarget` (in `Perm4/ExactWidthSix.lean`): the generic $4 \times 4$ permanent over $\mathbb{C}$ has a homogeneous width-6 ABP, and no homogeneous ABP of width $w \le 5$. Here a width-$w$ ABP is the uniform-width, four-layer homogeneous model `HasHomogeneousABP4 w` defined in `Perm4.lean` (row vector of linear forms, two $w \times w$ matrices of linear forms, column vector of linear forms).
